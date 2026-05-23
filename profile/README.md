@@ -1,10 +1,10 @@
-# ItsMyPassword
+# Keyfount
 
 > A deterministic password manager. **No vault. No sync. No cloud.** Just an algorithm.
 
 ## The idea
 
-Most password managers store an encrypted vault of your passwords somewhere — locally, in the cloud, or both. ItsMyPassword takes a different path: it **never stores any generated password**. Each time you visit a site, the extension recomputes your password from three inputs:
+Most password managers store an encrypted vault of your passwords somewhere — locally, in the cloud, or both. Keyfount takes a different path: it **never stores any generated password**. Each time you visit a site, the extension recomputes your password from three inputs:
 
 ```
 master password  +  site domain  +  email  ──►  PBKDF2-SHA256  ──►  your password
@@ -26,7 +26,7 @@ Same inputs ⇒ same password. Always.
 
 ## Repositories
 
-- [`extension`](https://github.com/ItsMyPassword/extension) — the Chrome extension (source code).
+- [`extension`](https://github.com/Keyfount/extension) — the Chrome extension (source code).
 
 ## License
 
